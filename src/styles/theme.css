@@ -1,0 +1,55 @@
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --color-base: #fafaf8;
+  --color-ink: #1c1917;
+  --color-ember: #e8693a;
+  --color-ember-dark: #d4522a;
+  --color-ember-light: #fde8df;
+  --color-ember-text: #b5431a;
+  --color-surface: #f5f4f0;
+  --color-border: #e7e5e4;
+  --color-muted: #78716c;
+  --color-hint: #a8a29e;
+
+  --color-success: #4a7c59;
+  --color-warning: #b45309;
+  --color-error: #b91c1c;
+
+  --radius-btn: 4px;
+  --radius-card: 6px;
+  --radius-pill: 20px;
+
+  --container-content: 1200px;
+
+  /* Shadcn  */
+  --color-background: var(--color-base);
+  --color-foreground: var(--color-ink);
+
+  --color-card: var(--color-surface);
+  --color-card-foreground: var(--color-ink);
+
+  --color-popover: var(--color-surface);
+  --color-popover-foreground: var(--color-ink);
+
+  --color-primary: var(--color-ember);
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: var(--color-surface);
+  --color-secondary-foreground: var(--color-ink);
+
+  --color-muted-foreground: var(--color-muted);
+
+  --color-accent: var(--color-ember-light);
+  --color-accent-foreground: var(--color-ember-text);
+
+  --color-destructive: var(--color-error);
+  --color-destructive-foreground: #ffffff;
+
+  --color-input: var(--color-border);
+  --color-ring: var(--color-ember);
+
+  --radius-lg: var(--radius-card);
+  --radius-md: calc(var(--radius-card) - 2px);
+  --radius-sm: calc(var(--radius-card) - 4px);
+}
