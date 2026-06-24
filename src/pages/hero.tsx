@@ -10,7 +10,6 @@ const mosaic = [
 const stats = [
     { value: '12k+', label: 'produtos' },
     { value: '3.4k', label: 'criadores' },
-    { value: '98%', label: 'satisfação' },
 ]
 
 export function Hero() {
@@ -42,7 +41,6 @@ export function Hero() {
                     </div>
 
                     <div className="mt-8 flex items-center gap-6">
-                        {/* Loop para renderizar as estatísticas e colocar uma barrinha vertical cinza dividindo, menos no primeiro item */}
                         {stats.map((s, i) => (
                             <div key={s.label} className="flex items-center gap-6">
                                 {i > 0 && <span className="h-8 w-px bg-border" aria-hidden="true" />}
@@ -57,9 +55,8 @@ export function Hero() {
                     </div>
                 </div>
 
-                {/* Mosaico */}
+                {/* Mosaico grid */}
                 <div className="grid grid-cols-2 gap-3 md:grid-cols-2">
-                    {/* Fazendo um map pra renderizar os cards com cor de fundo diferente baseado no tom do objeto */}
                     {mosaic.map((m) => (
                         <div
                             key={m.label}
